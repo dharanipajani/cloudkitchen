@@ -1,0 +1,195 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #d0ffb7;
+    color: #2e3d2f;
+    overflow-x: hidden;
+}
+
+#flyingSpoon {
+    position: absolute;
+    width: 50px;
+    top: -100px;
+    left: -100px;
+    transition: all 1.5s ease;
+}
+
+
+/* Header */
+header {
+    background: linear-gradient(45deg, #4caf50, #81c784);
+    text-align: center;
+    padding: 25px;
+    color: white;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: #c1fba4;
+    padding: 15px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: transform 0.3s ease, background 0.3s ease;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+}
+
+.call-btn {
+    background-color: #2e7d32;
+    color: white;
+}
+
+.whatsapp-btn {
+    background-color: #2e7d32;
+    color: white;
+}
+
+.menu-btn {
+    background-color: #2e7d32;
+    color: white;
+}
+
+.order-btn {
+    background-color: #2e7d32;
+    color: white;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 150px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 1000;
+    border-radius: 10px;
+}
+
+.dropdown-content a {
+    color: #2e7d32;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    transition: background 0.3s ease;
+}
+
+.dropdown-content a:hover {
+    background-color: #e8f5e9;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Gallery */
+.gallery {
+    text-align: center;
+    padding: 20px;
+    animation: fadeInUp 1.2s ease-in-out;
+}
+
+.gallery h2 {
+    color: #2e7d32;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 0 15px;
+}
+
+.image-grid img {
+    width: 100%;
+    height: 200px; /* same height for all */
+    object-fit: cover; /* crop without distortion */
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.image-grid img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Lightbox (full image view) */
+#lightbox {
+    display: none; /* hidden by default */
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+#lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+}
+
+#lightbox:target {
+    display: flex; /* show when active */
+}
+
+
+/* Footer */
+footer {
+    background-color: #4caf50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
